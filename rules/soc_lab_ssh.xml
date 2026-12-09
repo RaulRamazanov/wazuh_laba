@@ -1,0 +1,8 @@
+<group name="soc_lab,">
+  <rule id="100210" level="7">
+    <if_sid>5715</if_sid>
+    <user type="pcre2">^lab-admin$</user>
+    <srcip negate="yes">192.0.2.0/24</srcip>
+    <description>SOC lab: SSH login to lab-admin from outside the expected subnet.</description>
+  </rule>
+</group>

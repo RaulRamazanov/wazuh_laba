@@ -1,0 +1,2 @@
+Dec  9 10:00:01 lab-vm sshd[2101]: Accepted publickey for lab-admin from 198.51.100.27 port 51001 ssh2
+Dec  9 10:00:01 lab-vm sshd[2101]: Accepted publickey for lab-admin from 192.0.2.18 port 51001 ssh2
